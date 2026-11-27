@@ -96,6 +96,7 @@ const I18N = {
     lead: "Second-year Computer Science student at Tallinn University, focusing on software development and quality assurance. I enjoy finding what breaks, and building things that don't.",
     cta_projects: "See my projects",
     cta_cv: "Download CV (PDF)",
+    cv_soon: "Coming soon",
     lb_close: "Close",
     projects_h: "Projects",
     projects_sub:
@@ -185,6 +186,7 @@ const I18N = {
     lead: "Tallinna Ülikooli infotehnoloogia teise aasta tudeng tarkvaraarenduse suunal, huvitatud arendusest ja kvaliteedi tagamisest. Mulle meeldib leida, mis katki läheb, ja ehitada asju, mis ei lähe.",
     cta_projects: "Vaata projekte",
     cta_cv: "Lae CV alla (PDF)",
+    cv_soon: "Peagi saadaval",
     lb_close: "Sulge",
     projects_h: "Projektid",
     projects_sub: "Valik minu töödest. Iga kaart viib lähtekoodini GitHubis.",
@@ -277,7 +279,7 @@ const esc = (s) =>
 function render(lang) {
   const T = I18N[lang];
   document.documentElement.lang = lang;
-  $("#cvbtn").href = lang === "et" ? CV.et : CV.en;
+  $("#cvbtn").title = T.cv_soon;
   document.getElementById("lbx").setAttribute("aria-label", T.lb_close);
   document.querySelectorAll("[data-i]").forEach((el) => {
     el.textContent = T[el.dataset.i];
@@ -394,7 +396,6 @@ document.addEventListener("keydown", (e) => {
 });
 
 /* ---------- SHOW EMAIL ---------- */
-/* The address is only put together on click, so simple scrapers don't find it. */
 $("#showmail").addEventListener("click", (e) => {
   const address = [
     ["martin", "saarevali"].join("."),

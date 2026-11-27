@@ -45,6 +45,8 @@ main,footer{position:relative;z-index:1}
 .btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--blue);color:var(--blue)}
 .btn.primary{background:var(--blue);color:#fff}
 .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.disabled{border-color:var(--muted);color:var(--muted);opacity:.55;cursor:not-allowed}
+.btn.disabled:hover{transform:none;box-shadow:none}
 
 /* sections */
 section{padding:44px 0}
