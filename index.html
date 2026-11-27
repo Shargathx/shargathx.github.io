@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Saareväli – Portfolio</title>
+<meta name="description" content="Portfolio of Martin Saareväli: junior developer and QA tester based in Tallinn, Estonia.">
+<meta name="theme-color" content="#2E75B6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E75B6'/%3E%3Cpath d='M32 12 50 22v20L32 52 14 42V22z' fill='none' stroke='white' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M14 22l18 10 18-10M32 32v20' fill='none' stroke='white' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Martin Saareväli – Junior Developer / QA Tester">
+<meta property="og:description" content="Projects, skills and experience of a Computer Science student in Tallinn focusing on software development and quality assurance.">
+<meta property="og:url" content="https://shargathx.github.io/">
+<meta property="og:image" content="https://shargathx.github.io/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas class="cb" data-t="0"></canvas><canvas class="cb" data-t="1"></canvas><canvas class="cb" data-t="2"></canvas></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Martin Saareväli</a>
+    <a class="l" href="#projects" data-i="nav_projects"></a>
+    <a class="l" href="#about" data-i="nav_about"></a>
+    <a class="l" href="#skills" data-i="nav_skills"></a>
+    <a class="l" href="#contact" data-i="nav_contact"></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" aria-pressed="true">EN</button>
+      <button data-lang="et" aria-pressed="false">ET</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <p class="eyebrow" data-i="eyebrow"></p>
+    <h1>Martin Saareväli</h1>
+    <p class="role" data-i="role"></p>
+    <p class="lead" data-i="lead"></p>
+    <div class="btns">
+      <a class="btn primary" href="#projects" data-i="cta_projects"></a>
+      <a class="btn" id="cvbtn" href="cv/CV_Martin_Saarevali_ENG.pdf" download data-i="cta_cv"></a>
+      <a class="btn" href="https://github.com/Shargathx" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/msaarevali/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2 data-i="projects_h"></h2>
+      <p class="sub" data-i="projects_sub"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap cols">
+      <div>
+        <h2 data-i="exp_h"></h2>
+        <div style="height:18px"></div>
+        <div id="exp"></div>
+      </div>
+      <div>
+        <h2 data-i="edu_h"></h2>
+        <div style="height:18px"></div>
+        <div id="edu"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2 data-i="skills_h"></h2>
+      <div style="height:18px"></div>
+      <div class="cols">
+        <div id="tech"></div>
+        <div>
+          <div class="skillrow"><b data-i="other_h"></b><div class="chips" id="other"></div></div>
+          <div class="skillrow"><b data-i="lang_h"></b><div class="chips" id="langs"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true"><button type="button" id="lbx">&times;</button><img id="lbimg" alt=""><p id="lbcap"></p></div>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="row">
+      <span class="contact">
+        <button type="button" class="showmail" id="showmail" data-i="show_email"></button>
+        <a href="https://github.com/Shargathx" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/msaarevali/" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+      <span data-i="loc"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
