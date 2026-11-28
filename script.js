@@ -449,12 +449,19 @@ $("#showmail").addEventListener("click", (e) => {
   );
   targets.forEach((t) => t.classList.add("reveal"));
   let queue = 0;
+  const column = (el) =>
+    new Set(
+      [...el.parentNode.children]
+        .map((c) => c.offsetLeft)
+        .filter((x) => x < el.offsetLeft),
+    ).size;
   const io = new IntersectionObserver(
     (es) => {
       es.filter((e) => e.isIntersecting).forEach((e) => {
         const el = e.target;
         io.unobserve(el);
-        setTimeout(() => el.classList.add("in"), (queue++ % 3) * 90);
+        const step = el.classList.contains("card") ? column(el) : queue++ % 3;
+        setTimeout(() => el.classList.add("in"), step * 90);
       });
       setTimeout(() => {
         queue = 0;
