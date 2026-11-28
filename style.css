@@ -64,7 +64,8 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--blue);
 .body p{margin:0;font-size:15.5px;color:var(--ink)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:12.5px;font-weight:600;background:var(--chip);color:var(--blue-d);padding:3px 9px;border-radius:999px}
-.body .btn{margin-top:auto;align-self:flex-start;padding:8px 15px;font-size:14.5px}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.body .btn{padding:8px 15px;font-size:14.5px}
 
 /* two column blocks */
 .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}

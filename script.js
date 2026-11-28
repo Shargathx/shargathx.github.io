@@ -19,28 +19,18 @@ const PROJECTS = [
   },
   {
     img: "images/lostpearls-front.png",
-    repo: GH + "LostPearlsFront",
-    tags: ["Vue.js", "JavaScript", "Team project"],
+    links: [
+      { label: "Frontend", repo: GH + "LostPearlsFront" },
+      { label: "Backend", repo: GH + "LostPearlsBack" },
+    ],
+    tags: ["Vue.js", "JavaScript", "Java", "SQL", "Team project"],
     en: {
-      t: "LostPearls – Frontend",
-      d: "Frontend of a team project built during the ValiIT! program. The goal was to offer users new places to discover across Estonia and add an element of excitement through a small trivia game. Built with Vue.js and JavaScript within three weeks.",
+      t: "LostPearls",
+      d: "A web app built as a team during the ValiIT! program, offering people new places to discover across Estonia, along with a small trivia game. I worked on both the frontend (Vue.js, JavaScript) and the backend (Java), including the database and the data exchange between them. It was my first time working with Java, and we had a working MVP in three weeks.",
     },
     et: {
-      t: "LostPearls – Frontend",
-      d: "ValiIT! kursuse raames meeskonnatööna valminud veebirakenduse frontend. Eesmärk oli pakkuda inimestele uusi avastamisrõõme üle Eesti koos väikese trivia-mänguga. Valmis kolme nädalaga Vue.js-i ja JavaScripti abil.",
-    },
-  },
-  {
-    img: "images/lostpearls-back.png",
-    repo: GH + "LostPearlsBack",
-    tags: ["Java", "SQL", "Backend"],
-    en: {
-      t: "LostPearls – Backend",
-      d: "Backend of the same team project, with a database and several data tables enabling communication between the frontend and backend. My first experience working with Java, following object-oriented principles and keeping the code clean and readable.",
-    },
-    et: {
-      t: "LostPearls – Backend",
-      d: "Sama meeskonnaprojekti backend koos andmebaasi ja mitme andmetabeliga, mis võimaldavad frontendi ja backendi vahelist andmevahetust. Minu esimene kogemus Javaga, järgides objektorienteeritud põhimõtteid ja hoides koodi puhta ja loetavana.",
+      t: "LostPearls",
+      d: "ValiIT! kursuse raames meeskonnatööna valminud veebirakendus, mis pakub inimestele uusi avastamisrõõme üle Eesti koos väikese trivia-mänguga. Osalesin nii frontendi (Vue.js, JavaScript) kui ka backendi (Java) arendamises, sealhulgas töös andmebaasiga ja nendevahelise andmevahetuse loomisel. Töötasin esimest korda Javaga ning kolme nädalaga valmis toimiv MVP.",
     },
   },
   {
@@ -293,7 +283,7 @@ function render(lang) {
       <div class="body"><h3></h3>
         <div class="tags">${p.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         <p></p>
-        <a class="btn" href="${p.repo}" target="_blank" rel="noopener"></a></div></article>`,
+        <div class="links">${(p.links || [{ repo: p.repo }]).map((l) => `<a class="btn" href="${l.repo}" data-label="${l.label || ""}" target="_blank" rel="noopener"></a>`).join("")}</div></div></article>`,
     ).join("");
   }
   grid.querySelectorAll(".card").forEach((card) => {
@@ -301,7 +291,9 @@ function render(lang) {
       c = p[lang];
     card.querySelector("h3").textContent = c.t;
     card.querySelector("p").textContent = c.d;
-    card.querySelector(".btn").textContent = T.view + " \u2192";
+    card.querySelectorAll(".links .btn").forEach((a) => {
+      a.textContent = (a.dataset.label || T.view) + " \u2192";
+    });
     const im = card.querySelector("img");
     if (im) im.alt = c.t + " screenshot";
     const ph = card.querySelector(".ph b");
