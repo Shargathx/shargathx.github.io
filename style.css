@@ -52,7 +52,10 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--blue);
 .sub{color:var(--muted);margin:14px 0 26px;max-width:700px}
 
 /* project cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:24px}
+#projects .wrap{max-width:1320px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media(max-width:1150px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s}
 .card:hover{transform:translateY(-3px)}
 .shot{aspect-ratio:16/10;background:linear-gradient(135deg,var(--chip),var(--card));display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);position:relative;overflow:hidden}

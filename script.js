@@ -34,6 +34,48 @@ const PROJECTS = [
     },
   },
   {
+    img: "images/soul-rush.png",
+    repo: GH + "Soul-Rush",
+    tags: ["GDevelop 5", "2D game", "Team project"],
+    en: {
+      t: "Soul Rush",
+      d: "A 2D boss-rush game being developed as a team project in GDevelop 5, with combat built around deflecting attacks and breaking a boss's posture. The project includes automated Node.js checks that can run before each push.",
+    },
+    et: {
+      t: "Soul Rush",
+      d: "Meeskonnaprojektina GDevelop 5-s arendatav 2D boss‑rush-tüüpi mäng, mille võitlussüsteem põhineb rünnakute tõrjumisel ja vastase tasakaalu murdmisel. Projektis on automatiseeritud Node.js-i kontrollid, mida saab käivitada enne iga push'i.",
+    },
+  },
+  {
+    img: "images/mushroom-finder.png",
+    repo: GH + "MushroomFinder_SMIT",
+    tags: ["Angular", "Leaflet", "Java", "SQL"],
+    en: {
+      t: "Mushroom Finder",
+      d: "A map application for saving mushroom locations, with an Angular and Leaflet frontend, a Java backend and a SQL database. Includes location locking, error handling and API documentation.",
+    },
+    et: {
+      t: "Mushroom Finder",
+      d: "Kaardirakendus seenekohtade salvestamiseks, mille frontend põhineb Angularil ja Leafletil ning mis kasutab Java backendi ja SQL-andmebaasi. Rakenduses on asukohtade lukustamine, veakäsitlus ja API dokumentatsioon.",
+    },
+  },
+  {
+    img: "images/web-shop.png",
+    links: [
+      { label: "Frontend", repo: GH + "oo2026-frontend" },
+      { label: "Backend", repo: GH + "oo2026-backend" },
+    ],
+    tags: ["React", "TypeScript", "Java", "Spring Boot"],
+    en: {
+      t: "Web Shop (course project)",
+      d: "A web shop built during coursework, with a React and TypeScript frontend and a Java Spring Boot backend, including product and category management.",
+    },
+    et: {
+      t: "Veebipood (kursuseprojekt)",
+      d: "Õppetöö käigus loodud veebipood, millel on React'i ja TypeScripti frontend ning Java Spring Booti backend, sealhulgas toodete ja kategooriate haldus.",
+    },
+  },
+  {
     img: "images/herokuapp-tests.png",
     repo: GH + "Herokuapp-Test-through",
     tags: ["Playwright", "Test automation", "JavaScript"],
