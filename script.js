@@ -76,7 +76,7 @@ const PROJECTS = [
     },
   },
   {
-    img: "images/herokuapp-tests.png",
+    img: "images/HerokuTests.png",
     repo: GH + "Herokuapp-Test-through",
     tags: ["Playwright", "Test automation", "JavaScript"],
     en: {
@@ -102,7 +102,7 @@ const PROJECTS = [
     },
   },
   {
-    img: "images/test-cases.png",
+    img: "images/GuessingGameTests.png",
     repo: GH + "Guessing-Game/blob/main/Guessing%20Game/Tests/Test%20Cases.md",
     tags: ["Manual testing", "Test cases"],
     en: {
@@ -175,19 +175,43 @@ const I18N = {
       { t: "Pirita School of Economics", w: "2010–2013", d: "" },
     ],
     tech: [
-      ["Frontend","HTML, CSS, JavaScript, Vue.js"],
-      ["Backend","Java, Python, Object-Oriented Programming, Spring Boot, REST APIs"],
-      ["Databases","SQL, PostgreSQL"],
-      ["Software Development Processes","Agile methodologies, pair programming, code reviews"],
-      ["Teamwork","Experience working in a team across the full development lifecycle, team leadership and mentoring"],
-      ["Manual Testing","Basic knowledge of manual testing techniques and methodologies"],
-      ["Test Automation","Playwright and Selenium (JavaScript)"],
-      ["API Testing","Postman (RESTful APIs)"],
-      ["Performance Testing","Basic knowledge of performance testing tools (JMeter)"],
-      ["Project Management Tools","JIRA, Trello"],
-      ["Database Testing","Basic knowledge of writing SQL queries and validating databases"],
-      ["Creative Software","After Effects, Premiere Pro, Photoshop, Illustrator, Audition"],
-      ["AI Tools","prompt engineering, AI-assisted development and testing, CI/CD pipelines in GitHub"],
+      ["Frontend", "HTML, CSS, JavaScript, Vue.js"],
+      [
+        "Backend",
+        "Java, Python, Object-Oriented Programming, Spring Boot, REST APIs",
+      ],
+      ["Databases", "SQL, PostgreSQL"],
+      [
+        "Software Development Processes",
+        "Agile methodologies, pair programming, code reviews",
+      ],
+      [
+        "Teamwork",
+        "Experience working in a team across the full development lifecycle, team leadership and mentoring",
+      ],
+      [
+        "Manual Testing",
+        "Basic knowledge of manual testing techniques and methodologies",
+      ],
+      ["Test Automation", "Playwright and Selenium (JavaScript)"],
+      ["API Testing", "Postman (RESTful APIs)"],
+      [
+        "Performance Testing",
+        "Basic knowledge of performance testing tools (JMeter)",
+      ],
+      ["Project Management Tools", "JIRA, Trello"],
+      [
+        "Database Testing",
+        "Basic knowledge of writing SQL queries and validating databases",
+      ],
+      [
+        "Creative Software",
+        "After Effects, Premiere Pro, Photoshop, Illustrator, Audition",
+      ],
+      [
+        "AI Tools",
+        "prompt engineering, AI-assisted development and testing, CI/CD pipelines in GitHub",
+      ],
     ],
     other: [
       "Critical, analytical, and creative thinking",
@@ -258,19 +282,43 @@ const I18N = {
       { t: "Pirita majandusgümnaasium", w: "2010–2013", d: "" },
     ],
     tech: [
-      ["Frontend","HTML, CSS, JavaScript, Vue.js"],
-      ["Backend","Java, Python, objektorienteeritud programmeerimine, Spring Boot, REST API-d"],
-      ["Andmebaasid","SQL, PostgreSQL"],
-      ["Tarkvaraarenduse protsessid","Agile metoodikad, paarisprogrammeerimine, koodireviewd"],
-      ["Meeskonnatöö","Täieliku arendustsükli kogemus meeskonnatööna, meeskonna juhtimine ja juhendamine"],
-      ["Manuaalne testimine","Põhiteadmised manuaalsetest testimistehnikatest ning -metoodikatest"],
-      ["Testide automatiseerimine","Playwright ja Selenium (JavaScript)"],
-      ["API testimine","Postman (RESTful API-d)"],
-      ["Jõudlustestimine","Põhiteadmised jõudlustestimise tööriistadest (JMeter)"],
-      ["Projektijuhtimine","JIRA, Trello"],
-      ["Andmebaaside testimine","Põhiteadmised SQL päringutest ja andmebaaside valideerimisest"],
-      ["Loovtarkvara","After Effects, Premiere Pro, Photoshop, Illustrator, Audition"],
-      ["Tehisintellekti tööriistad","Promptimine, tehisintellekti-toega arendus ja testimine, CI/CD pipeline'id GitHubis"],
+      ["Frontend", "HTML, CSS, JavaScript, Vue.js"],
+      [
+        "Backend",
+        "Java, Python, objektorienteeritud programmeerimine, Spring Boot, REST API-d",
+      ],
+      ["Andmebaasid", "SQL, PostgreSQL"],
+      [
+        "Tarkvaraarenduse protsessid",
+        "Agile metoodikad, paarisprogrammeerimine, koodireviewd",
+      ],
+      [
+        "Meeskonnatöö",
+        "Täieliku arendustsükli kogemus meeskonnatööna, meeskonna juhtimine ja juhendamine",
+      ],
+      [
+        "Manuaalne testimine",
+        "Põhiteadmised manuaalsetest testimistehnikatest ning -metoodikatest",
+      ],
+      ["Testide automatiseerimine", "Playwright ja Selenium (JavaScript)"],
+      ["API testimine", "Postman (RESTful API-d)"],
+      [
+        "Jõudlustestimine",
+        "Põhiteadmised jõudlustestimise tööriistadest (JMeter)",
+      ],
+      ["Projektijuhtimine", "JIRA, Trello"],
+      [
+        "Andmebaaside testimine",
+        "Põhiteadmised SQL päringutest ja andmebaaside valideerimisest",
+      ],
+      [
+        "Loovtarkvara",
+        "After Effects, Premiere Pro, Photoshop, Illustrator, Audition",
+      ],
+      [
+        "Tehisintellekti tööriistad",
+        "Promptimine, tehisintellekti-toega arendus ja testimine, CI/CD pipeline'id GitHubis",
+      ],
     ],
     other: [
       "Kriitiline, analüütiline ja loov mõtlemine",
@@ -286,7 +334,6 @@ const I18N = {
   },
 };
 
-/* ---------- RENDER ---------- */
 const $ = (s) => document.querySelector(s);
 const esc = (s) =>
   s.replace(
@@ -301,7 +348,6 @@ function render(lang) {
   document.querySelectorAll("[data-i]").forEach((el) => {
     el.textContent = T[el.dataset.i];
   });
-  /* project cards are built once; a language switch only swaps their text (no rebuild = no flicker, images stay loaded) */
   const grid = $("#grid");
   if (!grid.children.length) {
     grid.innerHTML = PROJECTS.map(
@@ -370,7 +416,6 @@ try {
 } catch (e) {}
 render(start);
 
-/* ---------- LIGHTBOX ---------- */
 const lb = $("#lb"),
   lbimg = $("#lbimg"),
   lbcap = $("#lbcap"),
@@ -427,7 +472,6 @@ $("#showmail").addEventListener("click", (e) => {
   link.focus();
 });
 
-/* ---------- SCROLL REVEAL + ACTIVE NAV ---------- */
 (function () {
   if (!("IntersectionObserver" in window)) return;
   document.documentElement.classList.add("js-reveal");
@@ -487,34 +531,27 @@ $("#showmail").addEventListener("click", (e) => {
   );
 })();
 
-/* ---------- BACKGROUND: glass cubes in three blur layers ----------
-   - Slow tumbling wireframe cubes with faint glass faces.
-   - Pointer: touched edge slivers and face panes splinter off, tumble away and fade, then fly back and re-form.
-   - Click: a ripple runs outwards and splinters whatever it crosses.
-   - Parallax: distant cubes shift less than near ones as the pointer moves. */
 (function () {
   const cvs = [...document.querySelectorAll(".bg canvas.cb")];
   if (!cvs.length || !cvs[0].getContext) return;
   const ctxs = cvs.map((c) => c.getContext("2d"));
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const dark = window.matchMedia("(prefers-color-scheme: dark)");
-  /* ---- tuning ---- */
-  const SEG = 16; /* slivers per edge */
-  const GRID = 4; /* each glass face is a GRID x GRID set of panes */
-  const RADIUS = 15; /* pointer reach for edge slivers (px) */
-  const PANE_RADIUS = 24; /* pointer reach for glass panes (px) */
+  const SEG = 16;
+  const GRID = 4;
+  const RADIUS = 15;
+  const PANE_RADIUS = 24;
   const MIN_PUSH = 10,
-    MAX_PUSH = 34; /* how far pieces fly (px) */
-  const SPIN = 2.2; /* max tumble (radians) */
+    MAX_PUSH = 34;
+  const SPIN = 2.2;
   const OUT = 0.22,
     HOLD = 0.3,
-    BACK = 1.5; /* seconds: fly out, stay scattered, fly back and re-form */
+    BACK = 1.5;
   const RIPPLE_SPEED = 520,
     RIPPLE_MAX = 420,
-    RIPPLE_BAND = 20; /* click ripple: px/s, reach (px), thickness (px) */
-  const PARALLAX = [16, 9, 4]; /* px of shift for near / mid / far layers */
-  const FACE_ALPHA = 0; /* glass faces: 0 = off (wireframe only), 1 = on, 2 = stronger */
-  /* ---------------- */
+    RIPPLE_BAND = 20;
+  const PARALLAX = [16, 9, 4];
+  const FACE_ALPHA = 0;
   const TOTAL = OUT + HOLD + BACK;
   let W = 0,
     H = 0,
@@ -558,7 +595,6 @@ $("#showmail").addEventListener("click", (e) => {
   const outEase = (t) => 1 - Math.pow(1 - t, 3);
   const ioEase = (t) =>
     t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-  /* 0 = in place, 1 = fully scattered; the way back is the exact reverse of the way out */
   const scatter = (a) =>
     a <= 0
       ? 0
@@ -570,7 +606,6 @@ $("#showmail").addEventListener("click", (e) => {
             ? 1 - ioEase((a - OUT - HOLD) / BACK)
             : 0;
 
-  /* pointer path since the last frame (so fast sweeps do not skip pieces), clicks, parallax */
   let mx = null,
     my = null,
     px = null,
@@ -614,7 +649,6 @@ $("#showmail").addEventListener("click", (e) => {
     tx = ty = 0;
   });
   function nearPath(x, y, r) {
-    /* within r of the pointer's path? returns [dist, dx, dy] */
     const dx = mx - px,
       dy = my - py,
       l2 = dx * dx + dy * dy;
@@ -626,7 +660,6 @@ $("#showmail").addEventListener("click", (e) => {
     return d < r ? [d, ex, ey] : null;
   }
   function onRipple(x, y) {
-    /* is (x,y) on the front of a click ripple? returns [dist, dx, dy] */
     for (const r of ripples) {
       const dx = x - r.x,
         dy = y - r.y,
@@ -654,8 +687,8 @@ $("#showmail").addEventListener("click", (e) => {
         x: rnd(0, W),
         y: rnd(0, H),
         tier,
-        s: 70 - d * 48 + rnd(-6, 6) /* far cubes are smaller */,
-        a: 0.17 - d * 0.08 /* and a bit fainter */,
+        s: 70 - d * 48 + rnd(-6, 6),
+        a: 0.17 - d * 0.08,
         rx: rnd(0, 6.28),
         ry: rnd(0, 6.28),
         rz: rnd(0, 6.28),
@@ -746,14 +779,12 @@ $("#showmail").addEventListener("click", (e) => {
       return [x0, y0, x1, y1];
     };
     const maybe = (box) => {
-      if (rip)
-        return true; /* ripple front can be anywhere: let per-piece test decide */
+      if (rip) return true;
       return (
         ptr && box[2] >= bx0 && box[0] <= bx1 && box[3] >= by0 && box[1] <= by1
       );
     };
 
-    /* ---------- glass faces (far to near) ---------- */
     if (FACE_ALPHA > 0) {
       const order = F.map((f, i) => {
         let z = 0;
@@ -763,7 +794,6 @@ $("#showmail").addEventListener("click", (e) => {
       for (const [, fi] of order) {
         const f = F[fi],
           P = f.map((v) => pts[v]);
-        /* shade by how directly the face looks at the viewer */
         const ux = P[1][3] - P[0][3],
           uy = P[1][4] - P[0][4],
           uz = P[1][2] - P[0][2];
@@ -827,7 +857,6 @@ $("#showmail").addEventListener("click", (e) => {
           }
         ctx.fill();
         if (shards.length) {
-          /* shards share a few alpha levels, so each level is one fill */
           const bk = [[], [], [], [], [], []];
           for (const sh of shards)
             bk[Math.min(5, Math.round(sh[3] * 5))].push(sh);
@@ -857,7 +886,6 @@ $("#showmail").addEventListener("click", (e) => {
       }
     }
 
-    /* ---------- edges ---------- */
     const pieces = [];
     ctx.strokeStyle = `rgba(${col},${base})`;
     ctx.beginPath();
@@ -876,7 +904,7 @@ $("#showmail").addEventListener("click", (e) => {
         ctx.moveTo(A[0], A[1]);
         ctx.lineTo(B[0], B[1]);
         continue;
-      } /* untouched edge: one line */
+      }
       let any = false;
       const hx = ex / SEG / 2,
         hy = ey / SEG / 2;
@@ -898,7 +926,7 @@ $("#showmail").addEventListener("click", (e) => {
         if (f <= 0) {
           ctx.moveTo(cx0 - hx, cy0 - hy);
           ctx.lineTo(cx0 + hx, cy0 + hy);
-        } /* healthy sliver (batched) */ else {
+        } else {
           const th = c.erot[idx] * f,
             cs = Math.cos(th),
             sn = Math.sin(th);
@@ -940,7 +968,7 @@ $("#showmail").addEventListener("click", (e) => {
     last = now;
     if (!reduce) {
       parx += (tx - parx) * Math.min(1, dt * 3);
-      pary += (ty - pary) * Math.min(1, dt * 3); /* smooth parallax */
+      pary += (ty - pary) * Math.min(1, dt * 3);
       for (const r of ripples) r.t += dt;
       for (let i = ripples.length - 1; i >= 0; i--)
         if (ripples[i].t * RIPPLE_SPEED > RIPPLE_MAX) ripples.splice(i, 1);
