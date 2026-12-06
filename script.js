@@ -5,20 +5,20 @@ const CV = {
 };
 const PROJECTS = [
   {
-    img: "images/minikino.png",
+    img: "images/Cinemini.png",
     repo: GH + "Cinimini_project",
     tags: ["Web app", "Team of 5", "Project manager"],
     en: {
       t: "Minikino",
-      d: "Result of a two-week internship project at Tallinn University: a web solution for a client that lets users manipulate media, to teach children and young people about the influence and manipulative power of media. A team of five; I served as project manager and we followed agile methods.",
+      d: "Final result of a two-week internship project completed at Tallinn University. The goal of the project was to create a web solution for a client that allows media to be manipulated, in order to teach children and young people about the influence and manipulative power of media (for example, how removing colors from an image changes the emotions it evokes). The team had five members and I served as project manager. The work followed agile development methods.",
     },
     et: {
       t: "Minikino",
-      d: "Tallinna Ülikoolis valminud kahenädalase praktikaprojekti lõpptulemus: tellijale loodud veebilahendus, mis võimaldab meediat manipuleerida, et õpetada lastele ja noortele meedia mõju ning manipulatsiooni võimalusi. Meeskonda kuulus viis liiget ning ma täitsin projektijuhi rolli; töö toimus agiilseid meetodeid järgides.",
+      d: "Tallinna Ülikoolis valminud kahenädalase praktikaprojekti lõpptulemus. Projekti eesmärk oli luua tellijale veebilahendus, mis võimaldab meediat manipuleerida, et õpetada lastele ja noortele meedia mõju ning manipulatsiooni võimalusi (näiteks kuidas pildilt värvide eemaldamine mõjutab emotsioone). Meeskonda kuulus viis liiget ning täitsin projektijuhi rolli. Töö toimus agiilseid arendusmeetodeid järgides.",
     },
   },
   {
-    img: "images/lostpearls-front.png",
+    img: "images/LostPearls.png",
     links: [
       { label: "Frontend", repo: GH + "LostPearlsFront" },
       { label: "Backend", repo: GH + "LostPearlsBack" },
@@ -26,15 +26,15 @@ const PROJECTS = [
     tags: ["Vue.js", "JavaScript", "Java", "SQL", "Team project"],
     en: {
       t: "LostPearls",
-      d: "A web app built as a team during the ValiIT! program, offering people new places to discover across Estonia, along with a small trivia game. I worked on both the frontend (Vue.js, JavaScript) and the backend (Java), including the database and the data exchange between them. It was my first time working with Java, and we had a working MVP in three weeks.",
+      d: "As part of the ValiIT! program, we developed a web application as a team, aiming to offer people new places to discover across Estonia, along with a small trivia game. I took part in both frontend and backend development, using Vue.js, JavaScript and Java. This was my first time working with Java; I also worked with databases and helped build the data exchange between the frontend and backend. We followed object-oriented programming principles, and a working MVP was completed in three weeks.",
     },
     et: {
       t: "LostPearls",
-      d: "ValiIT! kursuse raames meeskonnatööna valminud veebirakendus, mis pakub inimestele uusi avastamisrõõme üle Eesti koos väikese trivia-mänguga. Osalesin nii frontendi (Vue.js, JavaScript) kui ka backendi (Java) arendamises, sealhulgas töös andmebaasiga ja nendevahelise andmevahetuse loomisel. Töötasin esimest korda Javaga ning kolme nädalaga valmis toimiv MVP.",
+      d: "ValiIT! kursuse raames arendasime meeskonnatööna veebirakenduse, mille eesmärk oli pakkuda inimestele uusi avastamisrõõme üle Eesti koos väikese trivia-mänguga. Osalesin nii frontendi kui ka backendi arendamises, kasutades Vue.js-i, JavaScripti ja Javat. Projekti käigus töötasin esimest korda Javaga, puutusin kokku andmebaasidega ning aitasin luua frontendi ja backendi vahelise andmevahetuse. Arenduses järgisime objektorienteeritud programmeerimise põhimõtteid ning kolme nädalaga valmis toimiv MVP.",
     },
   },
   {
-    img: "images/soul-rush.png",
+    img: "images/SoulRush.jpg",
     repo: GH + "Soul-Rush",
     tags: ["GDevelop 5", "2D game", "Team project"],
     en: {
@@ -81,24 +81,24 @@ const PROJECTS = [
     tags: ["Playwright", "Test automation", "JavaScript"],
     en: {
       t: "Automated Testing Scripts",
-      d: "Automation scripts written against the Herokuapp practice site, starting from basic actions such as clicking and progressing to more complex structures such as while-loops and element assertions.",
+      d: "Developed and improved automation scripts using the Herokuapp website, starting from basic actions such as clicking and progressing to more complex structures (e.g., while-loops and element assertions). This project helped strengthen my skills in testing and test automation.",
     },
     et: {
       t: "Automatiseeritud testide kirjutamine",
-      d: "Herokuapp harjutussaidi vastu kirjutatud automatiseerimisskriptid: alustades lihtsatest toimingutest nagu klikkimine ja liikudes keerukamate struktuurideni, näiteks while-loopid ja elementide kontrollimine.",
+      d: "Kasutasin veebisaiti Herokuapp erinevate automatiseerimisskriptide arendamiseks ja täiustamiseks, alustades lihtsamatest toimingutest, nagu klikkimised, kuni keerukamate struktuurideni (näiteks while-loopid ja elementide kontrollimine (assertions)), arendades sellega oma testimise ja testide automatiseerimise oskusi.",
     },
   },
   {
-    img: "images/guessing-game.png",
+    img: "images/GuessingGame.png",
     repo: GH + "Guessing-Game",
     tags: ["JavaScript", "IntelliJ", "Playwright"],
     en: {
       t: "Guessing Game",
-      d: "A small JavaScript game made to practice coding and logical thinking. It later served as the basis for writing automated tests with Playwright.",
+      d: "Developed a small JavaScript-based game to practice coding, logical thinking, and explore development using IntelliJ. Later continued development using Playwright and Visual Studio Code. The game was also used as a basis for writing test cases.",
     },
     et: {
       t: "Guessing Game",
-      d: "Väike JavaScripti mäng koodi ja loogilise mõtlemise harjutamiseks. Hiljem kasutasin seda mängu testjuhtumite kirjutamise aluseks Playwrightiga.",
+      d: "Kirjutasin JavaScripti baasil väikese mängu, et harjutada koodi kirjutamist ja loogilist mõtlemist ning uurida, mida saan IntelliJ abil luua. Hiljem jätkasin arendamist Playwrighti ja Visual Studio Code-i abil. Lisaks kasutasin seda mängu testjuhtumite kirjutamise alusena.",
     },
   },
   {
@@ -107,11 +107,11 @@ const PROJECTS = [
     tags: ["Manual testing", "Test cases"],
     en: {
       t: "Test Cases for Guessing Game",
-      d: "Test cases covering all key functionality of the game: button visibility, difficulty selection, player input, game reset and timer behaviour, written to ensure correct behaviour and minimise defects.",
+      d: "Created comprehensive test cases covering all key functionalities to ensure correct behavior and minimize potential defects. The tests validate button visibility, difficulty selection, player input, game reset functionality, and timer behavior.",
     },
     et: {
       t: "Testjuhtumid Guessing Game'i jaoks",
-      d: "Testjuhtumid, mis katavad mängu kõik olulised funktsioonid: nuppude nähtavus, raskusastme valik, mängija sisestatud numbreid, mängu lähtestamine ja taimeri käitumine.",
+      d: "Testjuhtumid, mis on loodud Guessing Game-i jaoks ning mis katavad kõik olulised funktsioonid, et tagada mängu täielik toimimine ja minimeerida võimalikke vigu. Need testid valideerivad nuppude nähtavust, raskusastme valikut, mängija sisestatud numbreid, mängu lähtestamist ja taimeri käitumist.",
     },
   },
 ];
@@ -143,12 +143,12 @@ const I18N = {
       {
         t: "ValiIT! Education Program – Full Stack Developer",
         w: "2025",
-        d: "An intensive 3.5-month retraining program: 6 weeks of classroom studies and 8 weeks of internship in an IT company. I gained practical skills in software development, and our team completed a full development cycle resulting in a functional web application.",
+        d: "An intensive 3.5-month retraining program consisting of 6 weeks of classroom studies and 8 weeks of internship in an IT company. I gained practical skills in software development and it prepared me to start working as a developer. As part of the program, our team completed a full development cycle, resulting in a functional web application.",
       },
       {
-        t: "Self-taught JavaScript and QA",
+        t: "Self-taught JavaScript Experience",
         w: "",
-        d: "After a 40-hour Udemy course I gained a solid understanding of testing methodologies, practising manual and automated testing with JIRA and Katalon, Postman for performance testing and Playwright for automated JavaScript tests.",
+        d: "After completing a 40-hour Udemy course, I gained a solid understanding of testing methodologies. I have practiced both manual and automated testing using tools such as JIRA and Katalon. In addition, I have used Postman for performance testing, Selenium for creating a simple number game, and Playwright for writing automated JavaScript tests.",
       },
       {
         t: "Student Assistant",
@@ -158,7 +158,7 @@ const I18N = {
       {
         t: "Video Editor at All Media Eesti AS",
         w: "2020–2023",
-        d: "News editing and live broadcast delivery, including colour correction and stabilisation of recorded material and managing archived content. I also worked with graphic design using After Effects and Photoshop.",
+        d: "I was responsible for news editing and live broadcast delivery, including organizing and improving recorded material (e.g., color correction and stabilization) and managing archived content. I also worked with graphic design using tools such as After Effects and Photoshop.",
       },
     ],
     edu: [
@@ -170,33 +170,28 @@ const I18N = {
       {
         t: "Tallinn School of Economics – Social Media Specialist",
         w: "2018–2020",
-        d: "Social media campaigns, publishing and performance analysis, plus photo and video content creation and editing.",
+        d: "Strategic creation and management of social media campaigns, publishing and performance analysis with a focus on SEO and key performance indicators to achieve optimal results. In addition, creation and editing of photo and video content.",
       },
       { t: "Pirita School of Economics", w: "2010–2013", d: "" },
     ],
     tech: [
-      ["Frontend", "HTML, CSS, JavaScript, Vue.js"],
-      [
-        "Backend",
-        "Java, Python, Object-Oriented Programming, Spring Boot, REST APIs",
-      ],
-      ["Databases", "SQL, PostgreSQL"],
-      [
-        "Testing",
-        "Manual testing, Playwright and Selenium (JavaScript), API testing with Postman, JMeter (basics), database testing (basics)",
-      ],
-      [
-        "Processes & tools",
-        "Agile, pair programming, code reviews, JIRA, Trello",
-      ],
-      ["AI tools", "prompt engineering, AI-assisted development and testing"],
-      [
-        "Creative software",
-        "Adobe After Effects, Premiere Pro, Photoshop, Illustrator, Audition",
-      ],
+      ["Frontend","HTML, CSS, JavaScript, Vue.js"],
+      ["Backend","Java, Python, Object-Oriented Programming, Spring Boot, REST APIs"],
+      ["Databases","SQL, PostgreSQL"],
+      ["Software Development Processes","Agile methodologies, pair programming, code reviews"],
+      ["Teamwork","Experience working in a team across the full development lifecycle, team leadership and mentoring"],
+      ["Manual Testing","Basic knowledge of manual testing techniques and methodologies"],
+      ["Test Automation","Playwright and Selenium (JavaScript)"],
+      ["API Testing","Postman (RESTful APIs)"],
+      ["Performance Testing","Basic knowledge of performance testing tools (JMeter)"],
+      ["Project Management Tools","JIRA, Trello"],
+      ["Database Testing","Basic knowledge of writing SQL queries and validating databases"],
+      ["Creative Software","After Effects, Premiere Pro, Photoshop, Illustrator, Audition"],
+      ["AI Tools","prompt engineering, AI-assisted development and testing, CI/CD pipelines in GitHub"],
     ],
     other: [
-      "Critical, analytical and creative thinking",
+      "Critical, analytical, and creative thinking",
+      "Prioritizing problem-solving over assigning blame",
       "Strong attention to detail",
       "Persistence",
       "Curiosity and patience",
@@ -231,12 +226,12 @@ const I18N = {
       {
         t: "ValiIT! täiendõppeprogramm – Full Stack arendaja",
         w: "2025",
-        d: "Intensiivne 3,5-kuuline ümberõppeprogramm: 6 nädalat auditoorset õpet ja 8 nädalat praktikat IT-ettevõttes. Omandasin praktilised oskused tarkvaraarenduses ning meeskonnana valmis meil toimiv veebirakendus.",
+        d: "Intensiivne 3,5-kuuline ümberõppeprogramm, mis koosnes 6-nädalasest auditoorsest õppest ja 8-nädalasest praktikast IT-ettevõttes. Omandasin praktilised oskused tarkvaraarenduses ning valmisoleku alustada tööd arendajana. Programmi raames läbisime meeskonnaga täismahus arendusprotsessi, mille tulemusena valmis töötav veebilahendus.",
       },
       {
         t: "Iseseisvalt omandatud JavaScripti kogemus",
         w: "",
-        d: "Pärast 40-tunnist Udemy kursust sain põhjaliku arusaama testimismetoodikatest: harjutasin manuaalset ja automatiseeritud testimist JIRA ja Katalon abil, Postmani jõudlustestimiseks ning Playwrighti JavaScripti testide jaoks.",
+        d: "Pärast 40-tunnise Udemy kursuse läbimist sain põhjaliku arusaama testimismetoodikatest. Olen harjutanud nii manuaalset kui ka automatiseeritud testimist, kasutades selliseid tööriistu nagu JIRA ja Katalon. Lisaks olen kasutanud Postmani jõudlustestimiseks, Seleniumit lihtsa numbrimängu loomiseks ning Playwrighti automatiseeritud JavaScripti testide kirjutamiseks.",
       },
       {
         t: "Õpilasassistent",
@@ -246,7 +241,7 @@ const I18N = {
       {
         t: "Videomonteerija ettevõttes All Media Eesti AS",
         w: "2020–2023",
-        d: "Uudiste montaaž ja otseülekannete edastamine, sealhulgas salvestatud materjali värvikorrektsioon ja stabiliseerimine ning arhiivisisu haldamine. Tegelesin ka graafilise disainiga After Effectsi ja Photoshopi abil.",
+        d: "Vastutasin uudiste montaaži ja otseülekannete edastamise eest, sealhulgas salvestatud materjali korrastamise, parandamise (nt värvikorrektsioon ja stabiliseerimine) ning arhiivisisu haldamise eest. Lisaks tegelesin graafilise disainiga, kasutades tööriistu nagu After Effects ja Photoshop.",
       },
     ],
     edu: [
@@ -258,41 +253,33 @@ const I18N = {
       {
         t: "Tallinna Majanduskool – Sotsiaalmeedia spetsialist",
         w: "2018–2020",
-        d: "Sotsiaalmeediakampaaniate loomine, avaldamine ja tulemuste analüüs ning foto- ja videosisu loomine ja monteerimine.",
+        d: "Sotsiaalmeediakampaaniate strateegiline loomine, avaldamine ja tulemuste analüüs, keskendudes SEO-le ja võtmenäitajate jälgimisele, et saavutada maksimaalsed tulemused. Lisaks foto- ja videosisu loomine ja monteerimine.",
       },
       { t: "Pirita majandusgümnaasium", w: "2010–2013", d: "" },
     ],
     tech: [
-      ["Frontend", "HTML, CSS, JavaScript, Vue.js"],
-      [
-        "Backend",
-        "Java, Python, objektorienteeritud programmeerimine, Spring Boot, REST API-d",
-      ],
-      ["Andmebaasid", "SQL, PostgreSQL"],
-      [
-        "Testimine",
-        "Manuaalne testimine, Playwright ja Selenium (JavaScript), API testimine Postmaniga, JMeter (põhiteadmised), andmebaaside testimine (põhiteadmised)",
-      ],
-      [
-        "Protsessid ja tööriistad",
-        "Agile, paarisprogrammeerimine, koodireviewd, JIRA, Trello",
-      ],
-      [
-        "Tehisintellekti tööriistad",
-        "promptimine, tehisintellekti-toega arendus ja testimine",
-      ],
-      [
-        "Loovtarkvara",
-        "Adobe After Effects, Premiere Pro, Photoshop, Illustrator, Audition",
-      ],
+      ["Frontend","HTML, CSS, JavaScript, Vue.js"],
+      ["Backend","Java, Python, objektorienteeritud programmeerimine, Spring Boot, REST API-d"],
+      ["Andmebaasid","SQL, PostgreSQL"],
+      ["Tarkvaraarenduse protsessid","Agile metoodikad, paarisprogrammeerimine, koodireviewd"],
+      ["Meeskonnatöö","Täieliku arendustsükli kogemus meeskonnatööna, meeskonna juhtimine ja juhendamine"],
+      ["Manuaalne testimine","Põhiteadmised manuaalsetest testimistehnikatest ning -metoodikatest"],
+      ["Testide automatiseerimine","Playwright ja Selenium (JavaScript)"],
+      ["API testimine","Postman (RESTful API-d)"],
+      ["Jõudlustestimine","Põhiteadmised jõudlustestimise tööriistadest (JMeter)"],
+      ["Projektijuhtimine","JIRA, Trello"],
+      ["Andmebaaside testimine","Põhiteadmised SQL päringutest ja andmebaaside valideerimisest"],
+      ["Loovtarkvara","After Effects, Premiere Pro, Photoshop, Illustrator, Audition"],
+      ["Tehisintellekti tööriistad","Promptimine, tehisintellekti-toega arendus ja testimine, CI/CD pipeline'id GitHubis"],
     ],
     other: [
       "Kriitiline, analüütiline ja loov mõtlemine",
+      "Lahenduste leidmise prioriteetimine süüdistamise asemel",
       "Tähelepanu detailidele",
       "Püsivus",
       "Uudishimu ja kannatlikkus",
       "Kommunikatsioon",
-      "Leitud vigade dokumenteerimine ja jälgimine",
+      "Leitud vigade (bug-ide) dokumenteerimine ja jälgimine",
       "Aja planeerimine ja meeskonnatöö",
     ],
     langs: ["Eesti keel – emakeel", "Inglise keel – kõrgtase"],
